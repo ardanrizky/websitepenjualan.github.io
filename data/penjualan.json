@@ -1,0 +1,18 @@
+[
+    {
+        "tanggal": "2026-04-15",
+        "produk": "es teh",
+        "kategori": "Kopi",
+        "jumlah": 1,
+        "harga": 10,
+        "total": 10
+    },
+    {
+        "tanggal": "2026-04-18",
+        "produk": "sapi",
+        "kategori": "Susu",
+        "jumlah": 50,
+        "harga": 10000,
+        "total": 500000
+    }
+]
